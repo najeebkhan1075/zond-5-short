@@ -1,0 +1,1112 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.186
+ },
+ {
+  "word": "first",
+  "start": 0.226,
+  "end": 0.504
+ },
+ {
+  "word": "travellers",
+  "start": 0.544,
+  "end": 1.055
+ },
+ {
+  "word": "around",
+  "start": 1.095,
+  "end": 1.419
+ },
+ {
+  "word": "the",
+  "start": 1.459,
+  "end": 1.645
+ },
+ {
+  "word": "Moon",
+  "start": 1.685,
+  "end": 1.917
+ },
+ {
+  "word": "were",
+  "start": 1.957,
+  "end": 2.189
+ },
+ {
+  "word": "not",
+  "start": 2.229,
+  "end": 2.415
+ },
+ {
+  "word": "astronauts.",
+  "start": 2.455,
+  "end": 3.012
+ },
+ {
+  "word": "They",
+  "start": 3.012,
+  "end": 3.287
+ },
+ {
+  "word": "were",
+  "start": 3.327,
+  "end": 3.601
+ },
+ {
+  "word": "two",
+  "start": 3.641,
+  "end": 3.861
+ },
+ {
+  "word": "very",
+  "start": 3.901,
+  "end": 4.176
+ },
+ {
+  "word": "small",
+  "start": 4.216,
+  "end": 4.546
+ },
+ {
+  "word": "tortoises.",
+  "start": 4.586,
+  "end": 5.191
+ },
+ {
+  "word": "In",
+  "start": 5.191,
+  "end": 5.313
+ },
+ {
+  "word": "September",
+  "start": 5.353,
+  "end": 5.76
+ },
+ {
+  "word": "nineteen",
+  "start": 5.8,
+  "end": 6.165
+ },
+ {
+  "word": "sixty-eight,",
+  "start": 6.205,
+  "end": 6.734
+ },
+ {
+  "word": "the",
+  "start": 6.774,
+  "end": 6.936
+ },
+ {
+  "word": "Soviet",
+  "start": 6.976,
+  "end": 7.261
+ },
+ {
+  "word": "Union",
+  "start": 7.301,
+  "end": 7.545
+ },
+ {
+  "word": "wanted",
+  "start": 7.585,
+  "end": 7.87
+ },
+ {
+  "word": "to",
+  "start": 7.91,
+  "end": 8.031
+ },
+ {
+  "word": "beat",
+  "start": 8.071,
+  "end": 8.275
+ },
+ {
+  "word": "America",
+  "start": 8.315,
+  "end": 8.64
+ },
+ {
+  "word": "around",
+  "start": 8.68,
+  "end": 8.964
+ },
+ {
+  "word": "the",
+  "start": 9.004,
+  "end": 9.167
+ },
+ {
+  "word": "Moon.",
+  "start": 9.207,
+  "end": 9.451
+ },
+ {
+  "word": "Their",
+  "start": 9.451,
+  "end": 9.698
+ },
+ {
+  "word": "Zond",
+  "start": 9.738,
+  "end": 9.945
+ },
+ {
+  "word": "Five",
+  "start": 9.985,
+  "end": 10.191
+ },
+ {
+  "word": "spacecraft",
+  "start": 10.231,
+  "end": 10.685
+ },
+ {
+  "word": "was",
+  "start": 10.725,
+  "end": 10.89
+ },
+ {
+  "word": "built",
+  "start": 10.93,
+  "end": 11.177
+ },
+ {
+  "word": "for",
+  "start": 11.217,
+  "end": 11.382
+ },
+ {
+  "word": "cosmonauts,",
+  "start": 11.422,
+  "end": 11.917
+ },
+ {
+  "word": "but",
+  "start": 11.957,
+  "end": 12.122
+ },
+ {
+  "word": "earlier",
+  "start": 12.162,
+  "end": 12.492
+ },
+ {
+  "word": "test",
+  "start": 12.532,
+  "end": 12.738
+ },
+ {
+  "word": "flights",
+  "start": 12.778,
+  "end": 13.108
+ },
+ {
+  "word": "had",
+  "start": 13.148,
+  "end": 13.313
+ },
+ {
+  "word": "failed.",
+  "start": 13.353,
+  "end": 13.683
+ },
+ {
+  "word": "So",
+  "start": 13.683,
+  "end": 13.821
+ },
+ {
+  "word": "scientists",
+  "start": 13.861,
+  "end": 14.367
+ },
+ {
+  "word": "chose",
+  "start": 14.407,
+  "end": 14.684
+ },
+ {
+  "word": "passengers",
+  "start": 14.724,
+  "end": 15.23
+ },
+ {
+  "word": "who",
+  "start": 15.27,
+  "end": 15.454
+ },
+ {
+  "word": "could",
+  "start": 15.494,
+  "end": 15.77
+ },
+ {
+  "word": "go",
+  "start": 15.81,
+  "end": 15.948
+ },
+ {
+  "word": "without",
+  "start": 15.988,
+  "end": 16.356
+ },
+ {
+  "word": "food,",
+  "start": 16.396,
+  "end": 16.672
+ },
+ {
+  "word": "and",
+  "start": 16.712,
+  "end": 16.896
+ },
+ {
+  "word": "never",
+  "start": 16.936,
+  "end": 17.212
+ },
+ {
+  "word": "complained.",
+  "start": 17.252,
+  "end": 17.804
+ },
+ {
+  "word": "Two",
+  "start": 17.804,
+  "end": 17.957
+ },
+ {
+  "word": "steppe",
+  "start": 17.997,
+  "end": 18.263
+ },
+ {
+  "word": "tortoises,",
+  "start": 18.303,
+  "end": 18.722
+ },
+ {
+  "word": "each",
+  "start": 18.762,
+  "end": 18.952
+ },
+ {
+  "word": "lighter",
+  "start": 18.992,
+  "end": 19.297
+ },
+ {
+  "word": "than",
+  "start": 19.337,
+  "end": 19.527
+ },
+ {
+  "word": "a",
+  "start": 19.567,
+  "end": 19.643
+ },
+ {
+  "word": "bag",
+  "start": 19.683,
+  "end": 19.835
+ },
+ {
+  "word": "of",
+  "start": 19.875,
+  "end": 19.99
+ },
+ {
+  "word": "sugar,",
+  "start": 20.03,
+  "end": 20.296
+ },
+ {
+  "word": "were",
+  "start": 20.336,
+  "end": 20.526
+ },
+ {
+  "word": "strapped",
+  "start": 20.566,
+  "end": 20.909
+ },
+ {
+  "word": "inside",
+  "start": 20.949,
+  "end": 21.215
+ },
+ {
+  "word": "with",
+  "start": 21.255,
+  "end": 21.446
+ },
+ {
+  "word": "seeds,",
+  "start": 21.486,
+  "end": 21.752
+ },
+ {
+  "word": "plants",
+  "start": 21.792,
+  "end": 22.058
+ },
+ {
+  "word": "and",
+  "start": 22.098,
+  "end": 22.251
+ },
+ {
+  "word": "fruit",
+  "start": 22.291,
+  "end": 22.519
+ },
+ {
+  "word": "fly",
+  "start": 22.559,
+  "end": 22.711
+ },
+ {
+  "word": "eggs.",
+  "start": 22.751,
+  "end": 22.98
+ },
+ {
+  "word": "On",
+  "start": 22.98,
+  "end": 23.104
+ },
+ {
+  "word": "September",
+  "start": 23.144,
+  "end": 23.559
+ },
+ {
+  "word": "fourteenth,",
+  "start": 23.599,
+  "end": 24.097
+ },
+ {
+  "word": "a",
+  "start": 24.137,
+  "end": 24.22
+ },
+ {
+  "word": "Proton",
+  "start": 24.26,
+  "end": 24.55
+ },
+ {
+  "word": "rocket",
+  "start": 24.59,
+  "end": 24.881
+ },
+ {
+  "word": "roared",
+  "start": 24.921,
+  "end": 25.211
+ },
+ {
+  "word": "up",
+  "start": 25.251,
+  "end": 25.375
+ },
+ {
+  "word": "from",
+  "start": 25.415,
+  "end": 25.623
+ },
+ {
+  "word": "Baikonur,",
+  "start": 25.663,
+  "end": 26.078
+ },
+ {
+  "word": "carrying",
+  "start": 26.118,
+  "end": 26.491
+ },
+ {
+  "word": "the",
+  "start": 26.531,
+  "end": 26.697
+ },
+ {
+  "word": "slowest",
+  "start": 26.737,
+  "end": 27.069
+ },
+ {
+  "word": "crew",
+  "start": 27.109,
+  "end": 27.316
+ },
+ {
+  "word": "in",
+  "start": 27.356,
+  "end": 27.481
+ },
+ {
+  "word": "space",
+  "start": 27.521,
+  "end": 27.77
+ },
+ {
+  "word": "history.",
+  "start": 27.81,
+  "end": 28.183
+ },
+ {
+  "word": "For",
+  "start": 28.183,
+  "end": 28.332
+ },
+ {
+  "word": "three",
+  "start": 28.372,
+  "end": 28.596
+ },
+ {
+  "word": "days,",
+  "start": 28.636,
+  "end": 28.86
+ },
+ {
+  "word": "Zond",
+  "start": 28.9,
+  "end": 29.086
+ },
+ {
+  "word": "Five",
+  "start": 29.126,
+  "end": 29.313
+ },
+ {
+  "word": "sailed",
+  "start": 29.353,
+  "end": 29.614
+ },
+ {
+  "word": "through",
+  "start": 29.654,
+  "end": 29.952
+ },
+ {
+  "word": "deep",
+  "start": 29.992,
+  "end": 30.179
+ },
+ {
+  "word": "space,",
+  "start": 30.219,
+  "end": 30.48
+ },
+ {
+  "word": "farther",
+  "start": 30.52,
+  "end": 30.818
+ },
+ {
+  "word": "from",
+  "start": 30.858,
+  "end": 31.045
+ },
+ {
+  "word": "Earth",
+  "start": 31.085,
+  "end": 31.309
+ },
+ {
+  "word": "than",
+  "start": 31.349,
+  "end": 31.535
+ },
+ {
+  "word": "any",
+  "start": 31.575,
+  "end": 31.724
+ },
+ {
+  "word": "living",
+  "start": 31.764,
+  "end": 32.026
+ },
+ {
+  "word": "creature",
+  "start": 32.066,
+  "end": 32.401
+ },
+ {
+  "word": "had",
+  "start": 32.441,
+  "end": 32.59
+ },
+ {
+  "word": "ever",
+  "start": 32.63,
+  "end": 32.817
+ },
+ {
+  "word": "been.",
+  "start": 32.857,
+  "end": 33.081
+ },
+ {
+  "word": "On",
+  "start": 33.081,
+  "end": 33.196
+ },
+ {
+  "word": "September",
+  "start": 33.236,
+  "end": 33.622
+ },
+ {
+  "word": "eighteenth,",
+  "start": 33.662,
+  "end": 34.125
+ },
+ {
+  "word": "it",
+  "start": 34.165,
+  "end": 34.28
+ },
+ {
+  "word": "swung",
+  "start": 34.32,
+  "end": 34.552
+ },
+ {
+  "word": "just",
+  "start": 34.592,
+  "end": 34.784
+ },
+ {
+  "word": "one",
+  "start": 34.824,
+  "end": 34.979
+ },
+ {
+  "word": "thousand",
+  "start": 35.019,
+  "end": 35.366
+ },
+ {
+  "word": "nine",
+  "start": 35.406,
+  "end": 35.598
+ },
+ {
+  "word": "hundred",
+  "start": 35.638,
+  "end": 35.947
+ },
+ {
+  "word": "and",
+  "start": 35.987,
+  "end": 36.141
+ },
+ {
+  "word": "fifty",
+  "start": 36.181,
+  "end": 36.412
+ },
+ {
+  "word": "kilometres",
+  "start": 36.452,
+  "end": 36.876
+ },
+ {
+  "word": "above",
+  "start": 36.916,
+  "end": 37.148
+ },
+ {
+  "word": "the",
+  "start": 37.188,
+  "end": 37.342
+ },
+ {
+  "word": "Moon's",
+  "start": 37.382,
+  "end": 37.652
+ },
+ {
+  "word": "far",
+  "start": 37.692,
+  "end": 37.846
+ },
+ {
+  "word": "side.",
+  "start": 37.886,
+  "end": 38.117
+ },
+ {
+  "word": "Luckily,",
+  "start": 38.117,
+  "end": 38.596
+ },
+ {
+  "word": "the",
+  "start": 38.636,
+  "end": 38.849
+ },
+ {
+  "word": "tortoises",
+  "start": 38.889,
+  "end": 39.421
+ },
+ {
+  "word": "survived",
+  "start": 39.461,
+  "end": 39.94
+ },
+ {
+  "word": "the",
+  "start": 39.98,
+  "end": 40.193
+ },
+ {
+  "word": "fiery",
+  "start": 40.233,
+  "end": 40.552
+ },
+ {
+  "word": "return.",
+  "start": 40.592,
+  "end": 41.018
+ },
+ {
+  "word": "Unluckily,",
+  "start": 41.018,
+  "end": 41.461
+ },
+ {
+  "word": "the",
+  "start": 41.501,
+  "end": 41.662
+ },
+ {
+  "word": "guidance",
+  "start": 41.702,
+  "end": 42.064
+ },
+ {
+  "word": "failed,",
+  "start": 42.104,
+  "end": 42.426
+ },
+ {
+  "word": "and",
+  "start": 42.466,
+  "end": 42.627
+ },
+ {
+  "word": "they",
+  "start": 42.667,
+  "end": 42.868
+ },
+ {
+  "word": "splashed",
+  "start": 42.908,
+  "end": 43.27
+ },
+ {
+  "word": "into",
+  "start": 43.31,
+  "end": 43.511
+ },
+ {
+  "word": "the",
+  "start": 43.551,
+  "end": 43.712
+ },
+ {
+  "word": "Indian",
+  "start": 43.752,
+  "end": 44.034
+ },
+ {
+  "word": "Ocean",
+  "start": 44.074,
+  "end": 44.316
+ },
+ {
+  "word": "instead",
+  "start": 44.356,
+  "end": 44.678
+ },
+ {
+  "word": "of",
+  "start": 44.718,
+  "end": 44.838
+ },
+ {
+  "word": "Kazakhstan.",
+  "start": 44.878,
+  "end": 45.361
+ },
+ {
+  "word": "Soviet",
+  "start": 45.361,
+  "end": 45.656
+ },
+ {
+  "word": "sailors",
+  "start": 45.696,
+  "end": 46.034
+ },
+ {
+  "word": "fished",
+  "start": 46.074,
+  "end": 46.369
+ },
+ {
+  "word": "them",
+  "start": 46.409,
+  "end": 46.62
+ },
+ {
+  "word": "out,",
+  "start": 46.66,
+  "end": 46.871
+ },
+ {
+  "word": "alive,",
+  "start": 46.911,
+  "end": 47.206
+ },
+ {
+  "word": "hungry,",
+  "start": 47.246,
+  "end": 47.583
+ },
+ {
+  "word": "and",
+  "start": 47.623,
+  "end": 47.792
+ },
+ {
+  "word": "about",
+  "start": 47.832,
+  "end": 48.085
+ },
+ {
+  "word": "ten",
+  "start": 48.125,
+  "end": 48.294
+ },
+ {
+  "word": "percent",
+  "start": 48.334,
+  "end": 48.671
+ },
+ {
+  "word": "lighter",
+  "start": 48.711,
+  "end": 49.048
+ },
+ {
+  "word": "than",
+  "start": 49.088,
+  "end": 49.299
+ },
+ {
+  "word": "before.",
+  "start": 49.339,
+  "end": 49.677
+ },
+ {
+  "word": "Three",
+  "start": 49.677,
+  "end": 49.915
+ },
+ {
+  "word": "months",
+  "start": 49.955,
+  "end": 50.234
+ },
+ {
+  "word": "later,",
+  "start": 50.274,
+  "end": 50.552
+ },
+ {
+  "word": "Apollo",
+  "start": 50.592,
+  "end": 50.871
+ },
+ {
+  "word": "Eight",
+  "start": 50.911,
+  "end": 51.149
+ },
+ {
+  "word": "carried",
+  "start": 51.189,
+  "end": 51.508
+ },
+ {
+  "word": "the",
+  "start": 51.548,
+  "end": 51.707
+ },
+ {
+  "word": "first",
+  "start": 51.747,
+  "end": 51.986
+ },
+ {
+  "word": "humans",
+  "start": 52.026,
+  "end": 52.304
+ },
+ {
+  "word": "around",
+  "start": 52.344,
+  "end": 52.623
+ },
+ {
+  "word": "the",
+  "start": 52.663,
+  "end": 52.822
+ },
+ {
+  "word": "Moon,",
+  "start": 52.862,
+  "end": 53.1
+ },
+ {
+  "word": "to",
+  "start": 53.14,
+  "end": 53.26
+ },
+ {
+  "word": "enormous",
+  "start": 53.3,
+  "end": 53.658
+ },
+ {
+  "word": "fame.",
+  "start": 53.698,
+  "end": 53.937
+ },
+ {
+  "word": "Zond",
+  "start": 53.937,
+  "end": 54.242
+ },
+ {
+  "word": "Five",
+  "start": 54.282,
+  "end": 54.587
+ },
+ {
+  "word": "had",
+  "start": 54.627,
+  "end": 54.871
+ },
+ {
+  "word": "never",
+  "start": 54.911,
+  "end": 55.277
+ },
+ {
+  "word": "orbited.",
+  "start": 55.317,
+  "end": 55.866
+ },
+ {
+  "word": "The",
+  "start": 55.866,
+  "end": 56.025
+ },
+ {
+  "word": "Moon's",
+  "start": 56.065,
+  "end": 56.342
+ },
+ {
+  "word": "gravity",
+  "start": 56.382,
+  "end": 56.698
+ },
+ {
+  "word": "bent",
+  "start": 56.738,
+  "end": 56.936
+ },
+ {
+  "word": "its",
+  "start": 56.976,
+  "end": 57.134
+ },
+ {
+  "word": "path,",
+  "start": 57.174,
+  "end": 57.411
+ },
+ {
+  "word": "like",
+  "start": 57.451,
+  "end": 57.649
+ },
+ {
+  "word": "a",
+  "start": 57.689,
+  "end": 57.768
+ },
+ {
+  "word": "boomerang,",
+  "start": 57.808,
+  "end": 58.244
+ },
+ {
+  "word": "and",
+  "start": 58.284,
+  "end": 58.442
+ },
+ {
+  "word": "flung",
+  "start": 58.482,
+  "end": 58.719
+ },
+ {
+  "word": "it",
+  "start": 58.759,
+  "end": 58.878
+ },
+ {
+  "word": "home.",
+  "start": 58.918,
+  "end": 59.155
+ },
+ {
+  "word": "But",
+  "start": 59.155,
+  "end": 59.314
+ },
+ {
+  "word": "the",
+  "start": 59.354,
+  "end": 59.512
+ },
+ {
+  "word": "tortoises",
+  "start": 59.552,
+  "end": 59.948
+ },
+ {
+  "word": "had",
+  "start": 59.988,
+  "end": 60.146
+ },
+ {
+  "word": "already",
+  "start": 60.186,
+  "end": 60.502
+ },
+ {
+  "word": "done",
+  "start": 60.542,
+  "end": 60.74
+ },
+ {
+  "word": "it,",
+  "start": 60.78,
+  "end": 60.939
+ },
+ {
+  "word": "quietly,",
+  "start": 60.979,
+  "end": 61.335
+ },
+ {
+  "word": "without",
+  "start": 61.375,
+  "end": 61.691
+ },
+ {
+  "word": "saying",
+  "start": 61.731,
+  "end": 62.008
+ },
+ {
+  "word": "a",
+  "start": 62.048,
+  "end": 62.127
+ },
+ {
+  "word": "single",
+  "start": 62.167,
+  "end": 62.444
+ },
+ {
+  "word": "word.",
+  "start": 62.484,
+  "end": 62.722
+ },
+ {
+  "word": "The",
+  "start": 62.722,
+  "end": 62.886
+ },
+ {
+  "word": "slowest",
+  "start": 62.926,
+  "end": 63.254
+ },
+ {
+  "word": "animals",
+  "start": 63.294,
+  "end": 63.622
+ },
+ {
+  "word": "on",
+  "start": 63.662,
+  "end": 63.785
+ },
+ {
+  "word": "Earth",
+  "start": 63.825,
+  "end": 64.072
+ },
+ {
+  "word": "had",
+  "start": 64.112,
+  "end": 64.276
+ },
+ {
+  "word": "won",
+  "start": 64.316,
+  "end": 64.48
+ },
+ {
+  "word": "the",
+  "start": 64.52,
+  "end": 64.684
+ },
+ {
+  "word": "fastest",
+  "start": 64.724,
+  "end": 65.052
+ },
+ {
+  "word": "race",
+  "start": 65.092,
+  "end": 65.297
+ },
+ {
+  "word": "of",
+  "start": 65.337,
+  "end": 65.461
+ },
+ {
+  "word": "all.",
+  "start": 65.501,
+  "end": 65.706
+ }
+]

@@ -1,0 +1,126 @@
+{
+ "full_duration": 65.705667,
+ "sentence_sum_raw": 70.181709,
+ "scale": 0.9362221002626198,
+ "sentences": [
+  {
+   "sentence": "The first travellers around the Moon were not astronauts.",
+   "start": 0.0,
+   "end": 3.012,
+   "duration": 3.012,
+   "words": 9
+  },
+  {
+   "sentence": "They were two very small tortoises.",
+   "start": 3.012,
+   "end": 5.191,
+   "duration": 2.179,
+   "words": 6
+  },
+  {
+   "sentence": "In September nineteen sixty-eight, the Soviet Union wanted to beat America around the Moon.",
+   "start": 5.191,
+   "end": 9.451,
+   "duration": 4.26,
+   "words": 14
+  },
+  {
+   "sentence": "Their Zond Five spacecraft was built for cosmonauts, but earlier test flights had failed.",
+   "start": 9.451,
+   "end": 13.683,
+   "duration": 4.232,
+   "words": 14
+  },
+  {
+   "sentence": "So scientists chose passengers who could go without food, and never complained.",
+   "start": 13.683,
+   "end": 17.804,
+   "duration": 4.121,
+   "words": 12
+  },
+  {
+   "sentence": "Two steppe tortoises, each lighter than a bag of sugar, were strapped inside with seeds, plants and fruit fly eggs.",
+   "start": 17.804,
+   "end": 22.98,
+   "duration": 5.175,
+   "words": 20
+  },
+  {
+   "sentence": "On September fourteenth, a Proton rocket roared up from Baikonur, carrying the slowest crew in space history.",
+   "start": 22.98,
+   "end": 28.183,
+   "duration": 5.203,
+   "words": 17
+  },
+  {
+   "sentence": "For three days, Zond Five sailed through deep space, farther from Earth than any living creature had ever been.",
+   "start": 28.183,
+   "end": 33.081,
+   "duration": 4.898,
+   "words": 19
+  },
+  {
+   "sentence": "On September eighteenth, it swung just one thousand nine hundred and fifty kilometres above the Moon's far side.",
+   "start": 33.081,
+   "end": 38.117,
+   "duration": 5.037,
+   "words": 18
+  },
+  {
+   "sentence": "Luckily, the tortoises survived the fiery return.",
+   "start": 38.117,
+   "end": 41.018,
+   "duration": 2.901,
+   "words": 7
+  },
+  {
+   "sentence": "Unluckily, the guidance failed, and they splashed into the Indian Ocean instead of Kazakhstan.",
+   "start": 41.018,
+   "end": 45.361,
+   "duration": 4.343,
+   "words": 14
+  },
+  {
+   "sentence": "Soviet sailors fished them out, alive, hungry, and about ten percent lighter than before.",
+   "start": 45.361,
+   "end": 49.677,
+   "duration": 4.315,
+   "words": 14
+  },
+  {
+   "sentence": "Three months later, Apollo Eight carried the first humans around the Moon, to enormous fame.",
+   "start": 49.677,
+   "end": 53.937,
+   "duration": 4.26,
+   "words": 15
+  },
+  {
+   "sentence": "Zond Five had never orbited.",
+   "start": 53.937,
+   "end": 55.866,
+   "duration": 1.93,
+   "words": 5
+  },
+  {
+   "sentence": "The Moon's gravity bent its path, like a boomerang, and flung it home.",
+   "start": 55.866,
+   "end": 59.155,
+   "duration": 3.289,
+   "words": 13
+  },
+  {
+   "sentence": "But the tortoises had already done it, quietly, without saying a single word.",
+   "start": 59.155,
+   "end": 62.722,
+   "duration": 3.566,
+   "words": 13
+  },
+  {
+   "sentence": "The slowest animals on Earth had won the fastest race of all.",
+   "start": 62.722,
+   "end": 65.706,
+   "duration": 2.984,
+   "words": 12
+  }
+ ]
+}

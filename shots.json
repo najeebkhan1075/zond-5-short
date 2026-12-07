@@ -1,0 +1,76 @@
+{
+ "fps": 30,
+ "total": 1971,
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 156,
+   "light": "golden",
+   "desc": "hook flash-forward: Proton rising, two tortoise heads in capsule window"
+  },
+  {
+   "id": 2,
+   "a": 156,
+   "b": 410,
+   "light": "day",
+   "desc": "lab: scientists, tortoises on table, control tortoises in vivarium"
+  },
+  {
+   "id": 3,
+   "a": 410,
+   "b": 689,
+   "light": "day",
+   "desc": "chosen passengers strapped in, Baikonur pad"
+  },
+  {
+   "id": 4,
+   "a": 689,
+   "b": 845,
+   "light": "day",
+   "desc": "launch, rocket climbs through clouds"
+  },
+  {
+   "id": 5,
+   "a": 845,
+   "b": 1144,
+   "light": "day",
+   "desc": "deep space capsule, floating tortoises, Earth and Moon"
+  },
+  {
+   "id": 6,
+   "a": 1144,
+   "b": 1490,
+   "light": "day",
+   "desc": "parachute splashdown Indian Ocean, sailors recover capsule"
+  },
+  {
+   "id": 7,
+   "a": 1490,
+   "b": 1618,
+   "light": "day",
+   "desc": "Apollo Eight fame, newspapers, proud tortoises"
+  },
+  {
+   "id": 8,
+   "a": 1618,
+   "b": 1775,
+   "light": "golden",
+   "desc": "boomerang/swing analogy, Moon gravity flings it home"
+  },
+  {
+   "id": 9,
+   "a": 1775,
+   "b": 1882,
+   "light": "day",
+   "desc": "quiet tortoises eating after return"
+  },
+  {
+   "id": 10,
+   "a": 1882,
+   "b": 1971,
+   "light": "golden",
+   "desc": "bronze tortoise statue under Moon, slowest won fastest race"
+  }
+ ]
+}
